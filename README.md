@@ -1,6 +1,6 @@
-# UmbraCast
+# Classcast
 
-UmbraCast generates a web page of links for students to share their screens with a presenter, powered by [VDO.ninja](https://vdo.ninja).
+Classcast generates a web page of links for students to share their screens with a presenter, powered by [VDO.ninja](https://vdo.ninja).
 
 ## Features
 
